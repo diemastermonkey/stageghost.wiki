@@ -1,3 +1,7 @@
-Welcome to the stageghost wiki! 
-**We're not ready yet!**
-Come back later, and remind me to update this.
+# **We're not ready yet!**
+# StageGhost: Chatbot for YouTube Livestreams/Automated Channels
+
+* **Designed for Raspberry Pi**
+* Currently supports YouTube, Twitter and Facebook in the works
+* Extensive automation features
+* Easily extended "general commands"
