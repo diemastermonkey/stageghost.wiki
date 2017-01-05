@@ -8,6 +8,7 @@
 * Unique, realtime user-controlled screen layouts
 * Chat- and server-controlled livestream manipulation
 * "Sub-back" and other features found in no other bot
+* Coming soon as a service, optionally
 
 # What's in the "Hacker's Kit"
 What's currently here can hardly be described as an install kit. All of the necessary programs are included, but you will need to meet some insane requirements, and much manual configuration will be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, details here should help.
@@ -26,5 +27,6 @@ Extras...
 1. This list is almost certainly incomplete:
 1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine)
 1. Download or clone the entire GIT hub
-1. Et cetera
+1. Carefully read the file **notes/dtv-install**. You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules might not install on other systems and they must be operable.
+1. 
 
