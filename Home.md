@@ -18,7 +18,7 @@ See also [known issues](https://github.com/diemastermonkey/stageghost/issues) an
 # What's in the "Hacker's Kit"
 What's currently here can hardly be described as an install kit. All of the necessary programs are included, but you will need to meet some insane requirements, and much manual configuration will be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, details here should help.
 
-# Insane Requisites
+# Insane Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
 * A YouTube API Key
 * A YouTube OAuth ClientSecret and ClientID
@@ -36,7 +36,7 @@ This list is almost certainly incomplete:
 1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine). Set up networking.
 1. SSH into the pi. Operation has only been tested under the 'pi' account.
 1. Download or clone the entire GIT hub. You should put it in **/pub/kits/sonicmonkeypi** but not ask why.
-1. Carefully read the file **notes/dtv-install**. You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable, test them before proceeding.
+1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable, test them before proceeding.
 
 ## Configuration
 1. Run `./PanelServer-startup` from the install root directory. If it doesn't start, fix things.
