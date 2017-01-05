@@ -20,9 +20,9 @@ What's currently here can hardly be described as an install kit. All of the nece
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
-* A YouTube API Key
-* A YouTube OAuth ClientSecret and ClientID
-* A YouTube channel - and a livestream, obviously
+* Your Own YouTube API Key
+* ...And a YouTube OAuth ClientSecret and ClientID
+* ...And a YouTube channel, and a livestream - obviously
 * Your usual streaming software (like obs), with window capture
 
 Extras...
