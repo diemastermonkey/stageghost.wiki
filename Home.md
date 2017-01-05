@@ -46,7 +46,7 @@ This list is almost certainly incomplete:
 1. If the "oauth2callback" fails (probably), just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file (or use the setup ui).
 1. Run `./ytRefreshTokens` manually, at least once. Check for errors in the output.
 
-# Bootstrapping
+## Bootstrapping
 1. **Start your livestream** if it isn't already running. It must be public, or the bot won't be able to get to it.
 1. Run `./ytGetStreamIDs` manually. Take a look at config/dronetv.livestreamid, config/dronetv.livechatid and config/dronetv.channelid - these are updated by ytGetStreamIDs, so they'd better be right or something's broken: Fix before continuing.
 1. Try running `./ytTools-startup` - watch for errors. 
