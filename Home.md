@@ -31,7 +31,8 @@ Extras...
 1. Carefully read the file **notes/dtv-install**. You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable, test them before proceeding.
 1. Run `./PanelServer-startup` from the install root directory. If it doesn't start, fix things.
 1. Go to `http://YourRaspberryPiIP:8000/cgi-bin/setup` in a browser - this will make troubleshooting easier
-1. Edit **config/dronetv.youtubeclientid**, or use the setup page, to set it to your YouTube API ClientID
+1. Edit **config/dronetv.channelid**, or use the setup UI, and set it to your YouTube Channel ID. Tip: Hover over your name one one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID.
+1. Edit **config/dronetv.youtubeclientid**, or setup, and set it to your YouTube API ClientID
 1. Put your YouTube Client Secret in **config/dronetv.youtubeclientsecret**
 1. Run `./ytAuthInit`, which prints-out a URL. Open the URL in a browser.
 1. Grant the bot access. Be sure to use the account that owns the live stream.
