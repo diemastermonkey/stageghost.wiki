@@ -39,33 +39,36 @@ This list is almost certainly incomplete:
 1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable, test them before proceeding.
 
 ## Configuration
-1. Run `./PanelServer-startup` from the install root directory. If it doesn't start, fix things.
-1. Go to `http://YourRaspberryPiIP:8000/cgi-bin/setup` in a browser - this will make troubleshooting easier
-1. Edit **config/dronetv.channelid**, or use the setup UI, and set it to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID. 
+1. Run `./PanelServer-startup` from the install root directory. If it doesn't start, fix things before proceeding.
+1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make troubleshooting the next steps easier.
 1. Edit **config/dronetv.youtubeclientid**, or setup, and set it to your YouTube API ClientID
 1. Edit **config/dronetv.youtubeclientsecret**, set it to your YouTube Client Secret 
+1. Edit **config/dronetv.channelid**, or use the setup UI, to set it to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID. 
 
-## Authentication, Authorization
-1. Run `./ytAuthInit`, which prints-out a URL. Open the URL in a browser.
-1. Grant the bot access. Be sure to use the account that owns the live stream.
-1. If the "oauth2callback" fails (probably), just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file (or use the setup ui to set the value).
+## Set Up Authentication, Authorization
+1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser.
+1. Approve access for the bot. Be sure to use the account that owns the live stream.
+1. If the "oauth2callback" fails (probably), just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
 1. Run `./ytRefreshTokens` manually, at least once. Check for errors in the output.
 1. Note: `./ytSinglePost "Hello"` is a useful test. It should post to your channel, when working.
+1. The log summaries in the **setup** ui will help in chasing-down errors
 
-## Bootstrapping
-1. **Start your livestream** if it isn't already running. It must be public, or the bot won't be able to get to it.
-1. Run `./ytGetStreamIDs` manually. Take a look at config/dronetv.livestreamid, config/dronetv.livechatid and config/dronetv.channelid - these are updated by ytGetStreamIDs, so they'd better be right or something's broken: Fix before continuing.
+## Connecting the Livestream
+1. **Start your livestream** if it isn't already running. It must be public, or the bot won't be able to get to it. Make sure chat is enabled and working ok.
+1. Run `./ytGetStreamIDs`
+1. Take a look at **config/dronetv.livestreamid**, **config/dronetv.livechatid** and **config/dronetv.channelid**. These are updated by ytGetStreamIDs, so if they're not right something is broken. Fix before continuing.
 1. Try running `./ytTools-startup` - watch for errors. 
 1. If, impossibly, everything has worked, the bot should have posted a "Hello" of some sort to your live stream chat.
-1. Check the setup ui (or *.log, *.debug) for insight, in the case of failures.
+1. Check the setup ui (or *.log, *.debug files) for insight, in the case of failures.
 
 # If That Actually Worked
-1. Go to http://YourRaspberryPiIP:8000/ - you should see the "PanelServer" display there. Capture and display this window in your OBS or other streaming software.
+1. Go to http://YourRaspberryPiIP:8000/ - you should see the "PanelServer" display there. 
+1. Capture and display this window in your OBS or other streaming software.
 1. Consider adding the startup script to your reboot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
-1. Alteratively, add only the startup scripts you need to your boot crontab: `./ytTools-startup`, `./PanelServer-startup`
+1. Alternatively, add only the startup scripts you need to your boot crontab: `./ytTools-startup`, `./PanelServer-startup`
 1. Schedule recurring jobs to purge logs: the `commands/.purgelogs` does this, or could be a guide for your own.
-1. Edit configuration files to suit your taste, or use the setup ui. You may want to adjust `dronetv.titles`, `dronetv.subcheck`, `dronetv.notetime`, `dronetv.maxnamelen` and others
-1. Take a look at - or run - `AttractMode`, which demonstrates automating titles, music, themes, etc.
-1. Take a look at scripts in the `commands` sub-directory: They demonstrate how to use almost every feature, and how to connect them to chat
+1. Edit configuration files to suit your taste, or use the setup ui. You may want to adjust **dronetv.titles**, **dronetv.subcheck**, **dronetv.notetime**, **dronetv.maxnamelen** and others
+1. Take a look at - or run - `./AttractMode`. It demonstrates automating titles, music, themes, etc.
+1. Take a look at the scripts in the `commands` sub-directory: They demonstrate how to use almost every feature, and how to connect them to chat
 
 # Coming Soon: Adding custom commands
