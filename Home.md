@@ -1,5 +1,5 @@
-# **We're not ready yet!** 
-Bot in action: http://youtube.com/dronesoundtv
+# **Not ready yet!** 
+See the bot in action: http://youtube.com/dronesoundtv
 
 See also [known issues](https://github.com/diemastermonkey/stageghost/issues) and [file manifest](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt).
 
@@ -60,6 +60,7 @@ This list is almost certainly incomplete:
 1. Try running `./ytTools-startup` - watch for errors. 
 1. If, impossibly, everything has worked, the bot should have posted a "Hello" of some sort to your live stream chat.
 1. Check the setup ui (or *.log, *.debug files) for insight, in the case of failures.
+1. See also, complete listing of config/* files at https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files
 
 # If That Actually Worked
 1. Go to http://your-raspberrypi-ip:8000 - you should see the "PanelServer" display there. 
