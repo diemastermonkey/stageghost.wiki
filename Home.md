@@ -25,8 +25,11 @@ Extras...
 
 # Setup - Theoretically
 1. This list is almost certainly incomplete:
-1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine)
+1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine). Set up networking.
 1. Download or clone the entire GIT hub. You should put it in **/pub/kits/sonicmonkeypi** but not ask why.
 1. Carefully read the file **notes/dtv-install**. You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable, test them before proceeding.
+1. Run `./PanelServer-startup` from the install root directory
+1. Go to `http://YourRaspberryPiIP:8000/cgi-bin/setup` in a browser - this will make troubleshooting easier
+1. Edit **config/dronetv.
 1. Consider adding the startup script to your crontab reboot: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
 1. Cont...
