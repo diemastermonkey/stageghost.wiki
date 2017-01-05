@@ -57,6 +57,7 @@ This list is almost certainly incomplete:
 1. Check the setup ui (or *.log, *.debug) for insight, in the case of failures.
 
 # If That Actually Worked
+1. Go to http://YourRaspberryPiIP:8000/ - you should see the "PanelServer" display there. Capture and display this window in your OBS or other streaming software.
 1. Consider adding the startup script to your reboot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
 1. Alteratively, add only the startup scripts you need to your boot crontab: `./ytTools-startup`, `./PanelServer-startup`
 1. Schedule recurring jobs to purge logs: the `commands/.purgelogs` does this, or could be a guide for your own.
