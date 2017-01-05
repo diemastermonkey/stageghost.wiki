@@ -33,10 +33,12 @@ Extras...
 1. Go to `http://YourRaspberryPiIP:8000/cgi-bin/setup` in a browser - this will make troubleshooting easier
 1. Edit **config/dronetv.channelid**, or use the setup UI, and set it to your YouTube Channel ID. Tip: Hover over your name one one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID.
 1. Edit **config/dronetv.youtubeclientid**, or setup, and set it to your YouTube API ClientID
-1. Put your YouTube Client Secret in **config/dronetv.youtubeclientsecret**
+1. Edit **config/dronetv.youtubeclientsecret**, set it to your YouTube Client Secret 
 1. Run `./ytAuthInit`, which prints-out a URL. Open the URL in a browser.
 1. Grant the bot access. Be sure to use the account that owns the live stream.
 1. If the "oauth2callback" fails (probably), just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file (or use the setup ui).
-1. 
+1. Run `./ytRefreshTokens` manually, at least once. Check for errors in the output.
+1. (a bunch more...)
+1. more...
 1. Consider adding the startup script to your crontab reboot: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
 1. Cont...
