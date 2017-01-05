@@ -1,4 +1,6 @@
-A minimal summary of the components and their purpose. See also [notes/manifest.txt](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt)
+A minimal summary of the components and their purpose. 
+See detailed listing in [notes/manifest.txt](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt)
+
 **Important**: The kit currently contains tools needed to run both a StageGhost-powered livestream **and** a Freesound-powered ANSI-animated ambient noise machine. These are separated below into "StageGhost" and "DronesoundTV", and will eventually be separate kits. For now...
 
 # StageGhost Components
