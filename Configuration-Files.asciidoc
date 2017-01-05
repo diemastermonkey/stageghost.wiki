@@ -1,0 +1,34 @@
+The standard config/* files and their purposes. There may still be site-specific settings used by individual commands/* scripts.
+
+----
+config/dronetv.channelid         YouTube: Channel ID of managed channel
+config/dronetv.description       YouTube: Safe copy of channel description used by ytModifyBroadcast
+config/dronetv.ducktest          DroneTV: Expression which, if matched, means music is playing
+config/dronetv.duckvolume        DroneTV: Volume at which samples played while music is playing
+config/dronetv.expletives        Chatbot: List of "bad words" that trigger ytCheapBan
+config/dronetv.filter            DroneTV: Frequency of system-wide low-pass filter
+config/dronetv.freesoundtoken    DroneTV: Freesound API token used by "mix" command, etc
+config/dronetv.livebroadcastid   YouTube: ID of managed broadcast as determined by ytGetStreamIDs
+config/dronetv.livechatid        YouTube: ID of managed livestream's livechat, as determined by ytGetStreamIDs
+config/dronetv.livestreamid      YouTube: ID of managed livestreamid as determined by ytGetStreamIDs
+config/dronetv.maxnamelen        DroneTV: Maximum length of username displayed in panel displays
+config/dronetv.musicplayer       DroneTV: Syntax (prefix) to play downloaded music for the 'mix' command
+config/dronetv.notetime          DroneTV: Time in minutes that "user notes", via commands/note, remain active
+config/dronetv.overlap           DroneTV: Percentage of sample lengthss that "overlap" while playing
+config/dronetv.restload          DroneTV: Fall-back to safe onboard samples when this load reached
+config/dronetv.searchdepth       DroneTV: Search results limit for Freesound keyword queries (150 to 500)
+config/dronetv.subcheck          DroneTV: If 1, "sub" command verifies user is subscriber. Else, ignores.
+config/dronetv.title             YouTube: Title of the stream, as last set by ytModifyBroadcast
+config/dronetv.titles            YouTube: List of random titles for the "title" command's "random" option
+config/dronetv.videourl          YouTube: Complete URL of current live stream as determined by ytGetStreamIDs
+config/dronetv.volume            DroneTV: Play volume of samples under normal (non-music-playing) conditions
+config/dronetv.wander            DroneTV: Die sides for 1-in-x chance that new random sounds will be followed
+config/dronetv.youtubeapikey     YouTube: Actual Google YouTube Developer API key
+config/dronetv.youtubeclientid   YouTube: Actual Google YouTube Developer Oauth client ID
+config/dronetv.youtubeclientsecret     YouTube: Actual Google YouTube Developer Oauth client ID
+config/dronetv.youtubeoauthtoken       YouTube: "Refreshable" oauth token managed by ytRefreshTokens
+config/dronetv.youtubeoauthtoken.json  YouTube: "Refreshable" oauth token managed by ytRefreshTokens, json
+config/dronetv.youtuberefreshtoken     YouTube: Token used only to refresh dronetv.youtubeoauthtoken
+config/soundcloud-client-id.txt        DroneTV: (Optional) Soundcloud API ID for use with "mix" command
+----
+
