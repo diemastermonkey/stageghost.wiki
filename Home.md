@@ -16,9 +16,9 @@ See also [known issues](https://github.com/diemastermonkey/stageghost/issues) an
 * Coming soon as a service, optionally
 
 # What's in the "Hacker's Kit"
-What's currently here can hardly be described as an install kit. All of the necessary programs are included, but you will need to meet some insane requirements, and much manual configuration will be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, details here should help.
+What's currently here can hardly be described as an install kit. All of the necessary programs are included, but you will need to meet some outrageous prerequisites, and much manual configuration will be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, details here should help.
 
-# Insane Prequisites
+# Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
 * A YouTube API Key
 * A YouTube OAuth ClientSecret and ClientID
