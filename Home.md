@@ -9,6 +9,7 @@ See the bot in action at http://youtube.com/dronesoundtv
 * Unique, realtime user-controlled screen layouts
 * Chat- and server-controlled livestream manipulation
 * "Sub-back" and other features found in no other bot
+* Weird "background noise" feature that's difficult to extricate
 * Coming soon as a service, optionally
 
 # What's in the "Hacker's Kit"
