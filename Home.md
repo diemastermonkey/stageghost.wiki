@@ -1,7 +1,8 @@
 # **We're not ready yet!** 
-See the bot in action: http://youtube.com/dronesoundtv
+Bot in action: http://youtube.com/dronesoundtv
 
-Known [issues](https://github.com/diemastermonkey/stageghost/issues)
+See also [known issues](https://github.com/diemastermonkey/stageghost/issues) and [file manifest](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt).
+
 # StageGhost: Chatbot for YouTube Livestreams/Automated Channels
 
 * **Designed for Raspberry Pi**
