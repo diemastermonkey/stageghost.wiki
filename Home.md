@@ -16,6 +16,15 @@ What's currently here can hardly be described as an install kit. All of the nece
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
 * A YouTube API Key
 * A YouTube OAuth ClientSecret and ClientID
+* A YouTube channel - and Livestream, obviously
+
 Extras...
 * A Freesound.org API key (for 'DroneTV' background sound)
 * A SoundCloud API key (for 'mix' command)
+
+# Setup - Theoretically
+This list is almost certainly incomplete:
+1. thing
+2. thing
+3. thing
+
