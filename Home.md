@@ -1,4 +1,4 @@
-# **We're not ready yet!**
+# **We're not ready yet!** See the bot in action at http://youtube.com/dronesoundtv
 # StageGhost: Chatbot for YouTube Livestreams/Automated Channels
 
 * **Designed for Raspberry Pi**
