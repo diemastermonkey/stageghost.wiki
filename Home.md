@@ -26,7 +26,7 @@ Extras...
 # Setup - Theoretically
 1. This list is almost certainly incomplete:
 1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine)
-1. Download or clone the entire GIT hub
+1. Download or clone the entire GIT hub. You should put it in **/pub/kits/sonicmonkeypi** but don't ask why.
 1. Carefully read the file **notes/dtv-install**. You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules might not install on other systems and they must be operable.
 1. 
 
