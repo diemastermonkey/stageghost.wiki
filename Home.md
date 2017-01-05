@@ -59,6 +59,6 @@ This list is almost certainly incomplete:
 1. Schedule recurring jobs to purge logs: the `commands/.purgelogs` does this, or could be a guide for your own.
 1. Edit configuration files to suit your taste, or use the setup ui. You may want to adjust `dronetv.titles`, `dronetv.subcheck`, `dronetv.notetime`, `dronetv.maxnamelen` and others
 1. Take a look at - or run - `AttractMode`, which demonstrates automating titles, music, themes, etc.
-1. Take a look at scripts in the `commands` sub-directory: They how to use almost every feature, and how to connect them to chat
+1. Take a look at scripts in the `commands` sub-directory: They demonstrate how to use almost every feature, and how to connect them to chat
 
 # Coming Soon: Adding custom commands
