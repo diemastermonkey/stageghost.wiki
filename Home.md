@@ -23,8 +23,8 @@ Extras...
 * A SoundCloud API key (for 'mix' command)
 
 # Setup - Theoretically
-This list is almost certainly incomplete:
-1. thing
-2. thing
-3. thing
+1. This list is almost certainly incomplete:
+1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine)
+1. Download or clone the entire GIT hub
+1. Et cetera
 
