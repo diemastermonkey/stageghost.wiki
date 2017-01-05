@@ -26,7 +26,7 @@ Extras...
 # Setup - Theoretically
 1. This list is almost certainly incomplete:
 1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine). Set up networking.
-1. SSH into the pi
+1. SSH into the pi. Operation has only been tested under the 'pi' account.
 1. Download or clone the entire GIT hub. You should put it in **/pub/kits/sonicmonkeypi** but not ask why.
 1. Carefully read the file **notes/dtv-install**. You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable, test them before proceeding.
 1. Run `./PanelServer-startup` from the install root directory. If it doesn't start, fix things.
@@ -38,7 +38,14 @@ Extras...
 1. Grant the bot access. Be sure to use the account that owns the live stream.
 1. If the "oauth2callback" fails (probably), just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file (or use the setup ui).
 1. Run `./ytRefreshTokens` manually, at least once. Check for errors in the output.
-1. (a bunch more...)
-1. more...
-1. Consider adding the startup script to your crontab reboot: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
+1. **Start your livestream!** if it isn't already running. It must be public, or the bot won't be able to get to it.
+1. Run `./ytGetStreamIDs` manually. Take a look at config/dronetv.livestreamid, config/dronetv.livechatid and config/dronetv.channelid - these are updated by ytGetStreamIDs, so they'd better be right or something's broken: Fix before continuing.
+1. Try running `./ytTools-startup` - watch for errors. 
+1. If, impossibly, everything has worked, the bot should have posted a "Hello" of some sort to your live stream chat.
+1. Check the setup ui (or *.log, *.debug) for insight, in the case of failures.
+
+# In The Event It Actually Works
+1. Consider adding the startup script to your reboot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
+1. Alteratively, add only the startup scripts you need to your boot crontab: `./ytTools-startup`, `./PanelServer-startup`
+1. Schedule recurring jobs to purge logs: the `commands/.purgelogs` does this, or could be a guide for your own.
 1. Cont...
