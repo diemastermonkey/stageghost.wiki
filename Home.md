@@ -6,7 +6,7 @@ See also [known issues](https://github.com/diemastermonkey/stageghost/issues) an
 # StageGhost: Chatbot for YouTube Livestreams/Automated Channels
 
 * **Designed for Raspberry Pi**
-* Supports YouTube. Twitter and Facebook in the works
+* Supports YouTube. Twitch and Facebook in the works
 * Extensive automation features
 * Easily extended "general commands"
 * Unique, realtime user-controlled screen layouts
