@@ -72,4 +72,10 @@ This list is almost certainly incomplete:
 1. Take a look at - or run - `./AttractMode`. It demonstrates automating titles, music, themes, etc.
 1. Take a look at the scripts in the `commands` sub-directory: They demonstrate how to use almost every feature, and how to connect them to chat
 
+# Advanced: Enable Dronesound
+1. Get a Freesound.org API Key (you will have to join): http://www.freesound.org/apiv2/apply
+2. Use the **setup** page to set your dronetv.freesoundtoken to your API key
+3. Run `./DroneTV-kludgeloop` or `./DroneTV` manually, or out of `./DroneTV-startup`
+4. Examine the files in the **moods** directory, and the `commands/mood` command for hints
+
 # Coming Soon: Adding custom commands
