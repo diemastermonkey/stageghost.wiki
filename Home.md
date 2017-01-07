@@ -64,6 +64,7 @@ This list is almost certainly incomplete:
 1. Try running `./ytTools-startup` - watch for errors. 
 1. If, impossibly, everything has worked, the bot should have posted a "Hello" of some sort to your live stream chat.
 1. Check the setup ui (or *.log, *.debug files) for insight, in the case of failures.
+1. The command `./ytSinglePost 'Hello world'` is a useful test. It should post to your chat, when working.
 1. See also, complete listing of config/* files at https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files
 
 # If That Actually Worked
