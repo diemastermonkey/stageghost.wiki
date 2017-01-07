@@ -47,16 +47,20 @@ This list is almost certainly incomplete:
 1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret. Note: Open the "OAuth 2.0 Client ID" details on the Google Developer Console to see the client secret.
 1. Set **config/dronetv.channelid** to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID. 
 
+## Start Your Livestream
+1. Before continuing, **Start your livestream** if it isn't already running. It must be public, or the bot won't be able to get to it.
+1. Make sure chat is enabled and working ok.
+
 ## Set Up Authentication, Authorization
-1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser.
+1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser...
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
-1. If the "oauth2callback" fails (probably), just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
-1. Run `./ytRefreshTokens` manually, at least once. Check for errors in the output.
+1. If the "oauth2callback" (probably) fails, just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
+1. Run `./ytGetStreamIDs` once manually. Check carefully for errors in the output. Fix before proceeding.
+1. Run `./ytRefreshTokens` once manually. Check for errors in the output.
 1. Note: `./ytSinglePost "Hello"` is a useful test. It should post to your channel, when working.
 1. The log summaries in the **setup** ui will help in chasing-down errors
 
 ## Connecting the Livestream
-1. **Start your livestream** if it isn't already running. It must be public, or the bot won't be able to get to it. Make sure chat is enabled and working ok.
 1. Run `./ytGetStreamIDs`
 1. Take a look at **config/dronetv.livestreamid**, **config/dronetv.livechatid** and **config/dronetv.channelid**. These are updated by ytGetStreamIDs, so if they're not right something is broken. Fix before continuing.
 1. Try running `./ytTools-startup` - watch for errors. 
