@@ -57,12 +57,10 @@ This list is almost certainly incomplete:
 1. If the "oauth2callback" (probably) fails, just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
 1. Run `./ytGetStreamIDs` once manually. Check carefully for errors in the output. Fix before proceeding.
 1. Run `./ytRefreshTokens` once manually. Check for errors in the output.
-1. Note: `./ytSinglePost "Hello"` is a useful test. It should post to your channel, when working.
 1. The log summaries in the **setup** ui will help in chasing-down errors
 
 ## Connecting the Livestream
-1. Run `./ytGetStreamIDs`
-1. Take a look at **config/dronetv.livestreamid**, **config/dronetv.livechatid** and **config/dronetv.channelid**. These are updated by ytGetStreamIDs, so if they're not right something is broken. Fix before continuing.
+1. Take a look at **config/dronetv.livestreamid**, **config/dronetv.livechatid** and **config/dronetv.channelid**. These are updated by `./ytGetStreamIDs`, so if they're not right, something is broken. Fix before continuing.
 1. Try running `./ytTools-startup` - watch for errors. 
 1. If, impossibly, everything has worked, the bot should have posted a "Hello" of some sort to your live stream chat.
 1. Check the setup ui (or *.log, *.debug files) for insight, in the case of failures.
