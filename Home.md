@@ -50,7 +50,8 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 ## Set Up Authentication, Authorization
 1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser.
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
-1. If the "oauth2callback" (probably) fails, just copy the part after `code=` from the location bar URL, and use the setup page to put it in **config/sg.yttemptoken**, or edit the file manually.
+1. If the "oauth2callback" (probably) fails, just copy the part after `code=` from the location bar URL
+1. Use the setup page to paste the code into **config/sg.yttemptoken** - or edit the file manually.
 1. Run `./ytValidateTokens` - check carefully for errors in the output.
 1. Run `./ytGetStreamIDs` - watch for errors.
 1. Run `./ytRefreshTokens` - check, watch, check...
