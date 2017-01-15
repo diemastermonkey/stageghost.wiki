@@ -9,8 +9,15 @@ The current kit requires you provide your own YouTube API keys, but they're free
 # Creating Credentials
 
 1. Go to your project's credentials at https://console.developers.google.com/apis/credentials
-1. Create an **API key** using "Create credentials" (don't create a service account key)
-1. Create am **OAuth client id** the same way. Choose the 'other' option (though it doesn't matter).
+1. Create an **API key** using "Create credentials" (don't create a service account key). Save the key, you need it shortly.
+1. Create am **OAuth client id** the same way. Choose the 'other' option (though it doesn't matter). Save both the **Client ID** and **Client secret** you'll need them both.
+
+# Configure StageGhost
+
+Use the setup page at **http://yourraspberrypi:8000/cgi-bin/setup**, or manually edit the following files, to set them accordingly. 
+Continue the [configuration process] (https://github.com/diemastermonkey/stageghost/wiki#configuration).
+
+
 
 
 
