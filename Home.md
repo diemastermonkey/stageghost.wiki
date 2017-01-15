@@ -51,26 +51,28 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser...
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
 1. If the "oauth2callback" (probably) fails, just copy the part after `code=` directly from the location bar URL, and put it in **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
-1. Run `./ytGetStreamIDs` once manually. Check carefully for errors in the output. Fix before proceeding.
-1. Run `./ytRefreshTokens` once manually. Check for errors in the output.
-1. The log summaries in the **setup** ui will help in chasing-down errors
+1. Run `./ytValidateTokens` - check carefully for errors in the output.
+1. Run `./ytGetStreamIDs` - watch for errors.
+1. Run `./ytRefreshTokens` - check, watch, check...
+1. Tip: The log summaries in the **setup** ui are ugly, but will help chase-down errors
 
 ## Connecting the Livestream
 1. Take a look at **config/dronetv.livestreamid**, **config/dronetv.livechatid** and **config/dronetv.channelid**. These are updated by `./ytGetStreamIDs`, so if they're not right, something is broken. Fix before continuing.
 1. Try running `./ytTools-startup` - watch for errors. 
-1. If, impossibly, everything has worked, the bot should have posted a "Hello" of some sort to your live stream chat.
-1. Check the setup ui (or *.log, *.debug files) for insight, in the case of failures.
-1. The command `./ytSinglePost 'Hello world'` is a useful test. It should post to your chat, when working.
-1. See also, complete listing of config/* files at https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files
+1. If, impossibly, everything has worked, the bot will post a "Hello" of some sort to your live stream chat.
+1. If not, check the setup ui (or *.log, *.debug files) for insight. 
+1. The command `./ytSinglePost 'Hello world'` is a handy test. It posts to chat, when working. It creates a log in 'setup', when it's not.
+1. Re-starting from the `./ytAuthInit` step above is a good option.
+1. See also the complete listing of config/* files at https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files
 
-# If That Actually Worked
-1. Go to http://your-raspberrypi-ip:8000 - you should see the "PanelServer" display there. 
-1. Capture and display this window in your OBS or other streaming software.
-1. Consider adding the startup script to your reboot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
-1. Alternatively, add only the startup scripts you need to your boot crontab: `./ytTools-startup`, `./PanelServer-startup`
+# If That All Worked
+1. Go to http://your-raspberrypi-ip:8000 - you should see the "PanelServer" display there.
+1. Capture and display this window in OBS or other streaming software.
+1. Consider adding the startup script to your boot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
+1. Alternatively, add only the startup scripts you need: `./ytTools-startup`, `./PanelServer-startup`
 1. Schedule recurring jobs to purge logs: the `commands/.purgelogs` does this, or could be a guide for your own.
-1. Edit configuration files to suit your taste, or use the setup ui. You may want to adjust **dronetv.titles**, **dronetv.subcheck**, **dronetv.notetime**, **dronetv.maxnamelen** and others
-1. Take a look at - or run - `./AttractMode`. It demonstrates automating titles, music, themes, etc.
+1. Edit configuration files to suit your taste, using the setup page or manually. You may want to adjust **dronetv.titles**, **dronetv.subcheck**, **dronetv.notetime**, and others
+1. Take a look at - or run - `./AttractMode`. It periodically changes titles, music, themes, etc.
 1. Take a look at the scripts in the `commands` sub-directory: They demonstrate how to use almost every feature, and how to connect them to chat
 
 # Advanced: Enable Dronesound
