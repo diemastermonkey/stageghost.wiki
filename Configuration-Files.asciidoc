@@ -1,4 +1,4 @@
-The standard config/* files and their purposes. There may still be site-specific settings used by individual commands/* scripts.
+The standard config/* files and their purposes. There may still be site-specific settings used by individual commands/* scripts. Noted as part of StageGhost/YouTube, or "Dronesound" functionality. Some may be missing from list.
 
 ----
 config/dronetv.channelid         YouTube: Channel ID of managed channel
@@ -21,6 +21,7 @@ config/dronetv.subcheck          DroneTV: If 1, "sub" command verifies user is s
 config/dronetv.title             YouTube: Title of the stream, as last set by ytModifyBroadcast
 config/dronetv.titles            YouTube: List of random titles for the "title" command's "random" option
 config/dronetv.videourl          YouTube: Complete URL of current live stream as determined by ytGetStreamIDs
+config/PanelServerVisitorLog.template  YouTube: Template for user cards used by "hype", other commands
 config/dronetv.volume            DroneTV: Play volume of samples under normal (non-music-playing) conditions
 config/dronetv.wander            DroneTV: Die sides for 1-in-x chance that new random sounds will be followed
 config/dronetv.youtubeapikey     YouTube: Actual Google YouTube Developer API key
@@ -29,6 +30,10 @@ config/dronetv.youtubeclientsecret     YouTube: Actual Google YouTube Developer 
 config/dronetv.youtubeoauthtoken       YouTube: "Refreshable" oauth token managed by ytRefreshTokens
 config/dronetv.youtubeoauthtoken.json  YouTube: "Refreshable" oauth token managed by ytRefreshTokens, json
 config/dronetv.youtuberefreshtoken     YouTube: Token used only to refresh dronetv.youtubeoauthtoken
+config/sg.callbackurl            SG: Callback for ytAuthInit. Broken is ok, but must be unchanged during auth.
+config/sg.colors                 SG: Colors available to "COLOR random" command, others
+config/sg.yttemptoken            SG: Temporary token used during ytValidateTokens initial auth
+config/stageghost.hypetime       SG: Minutes that HYPE content remains active on screen
+config/stageghost.userrefresh    SG: Minutes user data cached locally (used by ytUserInfo)
 config/soundcloud-client-id.txt        DroneTV: (Optional) Soundcloud API ID for use with "mix" command
 ----
-
