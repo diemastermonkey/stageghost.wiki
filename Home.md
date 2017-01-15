@@ -48,7 +48,7 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Make sure chat is enabled and working.
 
 ## Set Up Authentication, Authorization
-1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser...
+1. In the install directory, run `./ytAuthInit`. It prints-out a URL. It also gives you your precise next steps. Open the URL in a browser and prepare to follow the steps.
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
 1. If the "oauth2callback" (probably) fails, just copy the part after `code=` directly from the location bar URL, and put it in **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
 1. Run `./ytValidateTokens` - check carefully for errors in the output.
