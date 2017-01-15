@@ -6,17 +6,14 @@ See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/mast
 # StageGhost: Chatbot for YouTube Livestreams/Automated Channels
 
 * **Designed for Raspberry Pi**
-* Supports YouTube. Twitch and Facebook in the works
-* Extensive automation features
-* Easily extended "general commands"
-* Unique, realtime user-controlled screen layouts
+* Supports YouTube (Twitch and Facebook in the works)
 * Chat- and server-controlled livestream manipulation
-* "Sub-back" and other features found in no other bot
+* Extensive automation features, easily extended "general commands", unique, user-controlled screen layouts, "Sub-Back Bot" and other exclusive features
 * Weird "background noise" feature that's difficult to extricate
-* Coming soon as a service, optionally
+* Coming soon as a service?
 
 # What's in the "Hacker's Kit"
-What's currently here can hardly be described as an install kit. All of the necessary programs are included, but you will need to meet some outrageous prerequisites, and much manual configuration will be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, details here should help.
+This can hardly be described as an install kit. All of the right programs are included, but you will need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, these details should help.
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
