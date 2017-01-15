@@ -13,7 +13,7 @@ See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/mast
 * Coming soon as a service?
 
 # What's in the Kit
-This can hardly be described as an install kit. All of the right programs are included, but you will need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, these details should help.
+This can hardly be described as an install kit. All of the right programs are included, but you will need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave, these details should help.
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
@@ -32,12 +32,12 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine). Set up networking.
 1. SSH into the pi. Operation has only been tested under the 'pi' account.
 1. Download or clone the entire GIT hub. You should put it in **/pub/kits/sonicmonkeypi** but not ask why.
-1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable, test them before proceeding.
+1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable: Test them before proceeding.
 
 ## Configuration
 1. Run `./PanelServer-startup` from the install root directory. If it doesn't start, fix things before proceeding.
 1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make troubleshooting the next steps easier.
-1. Get your Google YouTube API creds from https://console.developers.google.com/apis/credentials. More [help here] (https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
+1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). Read [this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) for more help.
 1. Edit **config/dronetv.youtubeapikey**, or use the setup page, to set it to your  YouTube API Key
 1. Set **config/dronetv.youtubeclientid** to your YouTube API ClientID
 1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret. Note: Open the "OAuth 2.0 Client ID" details on the Google Developer Console to see the client secret.
