@@ -3,29 +3,29 @@ The standard config/* files and their purposes. There may still be site-specific
 ----
 dronetv.channelid         SG: Channel ID of managed channel
 dronetv.description       SG: Safe copy of channel description used by ytModifyBroadcast
-dronetv.ducktest          DroneTV: Expression which, if matched, means music is playing
-dronetv.duckvolume        DroneTV: Volume at which samples played while music is playing
+dronetv.ducktest          DTV: Expression which, if matched, means music is playing
+dronetv.duckvolume        DTV: Volume at which samples played while music is playing
 dronetv.expletives        Chatbot: List of "bad words" that trigger ytCheapBan
-dronetv.filter            DroneTV: Frequency of system-wide low-pass filter
-dronetv.freesoundtoken    DroneTV: Freesound API token used by "mix" command, etc
+dronetv.filter            DTV: Frequency of system-wide low-pass filter
+dronetv.freesoundtoken    DTV: Freesound API token used by "mix" command, etc
 dronetv.livebroadcastid   SG: ID of managed broadcast as determined by ytGetStreamIDs
 dronetv.livechatid        SG: ID of managed livestream's livechat, as determined by ytGetStreamIDs
 dronetv.livestreamid      SG: ID of managed livestreamid as determined by ytGetStreamIDs
-dronetv.maxnamelen        DroneTV: Maximum length of username displayed in panel displays
-dronetv.musicplayer       DroneTV: Syntax (prefix) to play downloaded music for the 'mix' command
-dronetv.notetime          DroneTV: Time in minutes that "user notes", via commands/note, remain active
-dronetv.overlap           DroneTV: Percentage of sample lengthss that "overlap" while playing
-dronetv.restload          DroneTV: Fall-back to safe onboard samples when this load reached
-dronetv.searchdepth       DroneTV: Search results limit for Freesound keyword queries (150 to 500)
-dronetv.subcheck          DroneTV: If 1, "sub" command verifies user is subscriber. Else, ignores.
+dronetv.maxnamelen        DTV: Maximum length of username displayed in panel displays
+dronetv.musicplayer       DTV: Syntax (prefix) to play downloaded music for the 'mix' command
+dronetv.notetime          DTV: Time in minutes that "user notes", via commands/note, remain active
+dronetv.overlap           DTV: Percentage of sample lengthss that "overlap" while playing
+dronetv.restload          DTV: Fall-back to safe onboard samples when this load reached
+dronetv.searchdepth       DTV: Search results limit for Freesound keyword queries (150 to 500)
+dronetv.subcheck          DTV: If 1, "sub" command verifies user is subscriber. Else, ignores.
 dronetv.title             SG: Title of the stream, as last set by ytModifyBroadcast
 dronetv.titles            SG: List of random titles for the "title" command's "random" option
 dronetv.videourl          SG: Complete URL of current live stream as determined by ytGetStreamIDs
 PanelServerVisitorLog.template  SG: Template for user cards used by "hype", other commands
-dronetv.volume            DroneTV: Play volume of samples under normal (non-music-playing) conditions
-dronetv.wander            DroneTV: Die sides for 1-in-x chance that new random sounds will be followed
-dronetv.youtubeapikey     SG: Actual Google YouTube Developer API key
-dronetv.youtubeclientid   SG: Actual Google YouTube Developer Oauth client ID
+dronetv.volume                  DTV: Play volume of samples under normal (non-music-playing) conditions
+dronetv.wander                  DTV: Die sides for 1-in-x chance that new random sounds will be followed
+dronetv.youtubeapikey           SG: Actual Google YouTube Developer API key
+dronetv.youtubeclientid         SG: Actual Google YouTube Developer Oauth client ID
 dronetv.youtubeclientsecret     SG: Actual Google YouTube Developer Oauth client ID
 dronetv.youtubeoauthtoken       SG: "Refreshable" oauth token managed by ytRefreshTokens
 dronetv.youtubeoauthtoken.json  SG: "Refreshable" oauth token managed by ytRefreshTokens, json
@@ -35,5 +35,5 @@ sg.colors                 SG: Colors available to "COLOR random" command, others
 sg.yttemptoken            SG: Temporary token used during ytValidateTokens initial auth
 stageghost.hypetime       SG: Minutes that HYPE content remains active on screen
 stageghost.userrefresh    SG: Minutes user data cached locally (used by ytUserInfo)
-soundcloud-client-id.txt        DroneTV: (Optional) Soundcloud API ID for use with "mix" command
+soundcloud-client-id.txt  DTV: (Optional) Soundcloud API ID for use with "mix" command
 ----
