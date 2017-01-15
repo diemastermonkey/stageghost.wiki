@@ -7,12 +7,12 @@ dronetv.ducktest          DTV: Expression which, if matched, means music is play
 dronetv.duckvolume        DTV: Volume at which samples played while music is playing
 dronetv.expletives        Chatbot: List of "bad words" that trigger ytCheapBan
 dronetv.filter            DTV: Frequency of system-wide low-pass filter
-dronetv.freesoundtoken    DTV: Freesound API token used by "mix" command, etc
+dronetv.freesoundtoken    DTV: Freesound API token used by "drone" command, etc
 dronetv.livebroadcastid   SG: ID of managed broadcast as determined by ytGetStreamIDs
 dronetv.livechatid        SG: ID of managed livestream's livechat, as determined by ytGetStreamIDs
 dronetv.livestreamid      SG: ID of managed livestreamid as determined by ytGetStreamIDs
 dronetv.maxnamelen        DTV: Maximum length of username displayed in panel displays
-dronetv.musicplayer       DTV: Syntax (prefix) to play downloaded music for the 'mix' command
+dronetv.musicplayer       DTV: Syntax prefix to play downloaded music for the 'mix' command
 dronetv.notetime          DTV: Time in minutes that "user notes", via commands/note, remain active
 dronetv.overlap           DTV: Percentage of sample lengthss that "overlap" while playing
 dronetv.restload          DTV: Fall-back to safe onboard samples when this load reached
