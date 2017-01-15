@@ -41,7 +41,7 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Using the 'setup' page, set **config/dronetv.youtubeapikey**, to your YouTube API Key (or edit the file manually).
 1. Set **config/dronetv.youtubeclientid** to your YouTube API ClientID
 1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret
-1. (Retired, skip this step) Set **config/dronetv.channelid** to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID.
+1. (Retired, skip this step) Set **config/dronetv.channelid** to your YouTube Channel ID.
 
 ## Start Your Livestream
 1. Before continuing, **Start your livestream**. It must be public, or the bot can't get to it.
