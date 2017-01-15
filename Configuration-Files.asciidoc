@@ -26,7 +26,7 @@ dronetv.volume                  DTV: Play volume of samples under normal (non-mu
 dronetv.wander                  DTV: Die sides for 1-in-x chance that new random sounds will be followed
 dronetv.youtubeapikey           SG: Actual Google YouTube Developer API key
 dronetv.youtubeclientid         SG: Actual Google YouTube Developer Oauth client ID
-dronetv.youtubeclientsecret     SG: Actual Google YouTube Developer Oauth client ID
+dronetv.youtubeclientsecret     SG: Actual Google YouTube Developer Oauth client Secret
 dronetv.youtubeoauthtoken       SG: "Refreshable" oauth token managed by ytRefreshTokens
 dronetv.youtubeoauthtoken.json  SG: "Refreshable" oauth token managed by ytRefreshTokens, json
 dronetv.youtuberefreshtoken     SG: Token used only to refresh dronetv.youtubeoauthtoken
