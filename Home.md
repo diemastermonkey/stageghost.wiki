@@ -35,17 +35,17 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable: Test them before proceeding.
 
 ## Configuration
-1. Run `./PanelServer-startup` from the install root directory. If it doesn't start, fix things before proceeding.
-1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make troubleshooting the next steps easier.
-1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). Read [this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) for more help.
-1. Edit **config/dronetv.youtubeapikey**, or use the setup page, to set it to your  YouTube API Key
+1. Run `./PanelServer-startup` from the install directory. If it doesn't start, fix it before proceeding.
+1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make the next steps easier.
+1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). For more help, [read this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
+1. Set **config/dronetv.youtubeapikey**, to your  YouTube API Key (or edit the file manually).
 1. Set **config/dronetv.youtubeclientid** to your YouTube API ClientID
-1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret. Note: Open the "OAuth 2.0 Client ID" details on the Google Developer Console to see the client secret.
-1. Set **config/dronetv.channelid** to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID. 
+1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret
+1. _ (Retired) Set **config/dronetv.channelid** to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID. _
 
 ## Start Your Livestream
-1. Before continuing, **Start your livestream** if it isn't already running. It must be public, or the bot won't be able to get to it.
-1. Make sure chat is enabled and working ok.
+1. Before continuing, **Start your livestream** if it isn't running. It must be public, or the bot won't be able to get to it.
+1. Make sure chat is enabled and working.
 
 ## Set Up Authentication, Authorization
 1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser...
