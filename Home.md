@@ -48,12 +48,13 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Make sure chat is enabled and working.
 
 ## Set Up Authentication, Authorization
-1. In the install directory, run `./ytAuthInit`. It prints-out a URL. It also gives you your precise next steps. Open the URL in a browser and prepare to follow the steps.
+1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser.
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
 1. If the "oauth2callback" (probably) fails, just copy the part after `code=` directly from the location bar URL, and put it in **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
 1. Run `./ytValidateTokens` - check carefully for errors in the output.
 1. Run `./ytGetStreamIDs` - watch for errors.
 1. Run `./ytRefreshTokens` - check, watch, check...
+1. Tip: `./ytAuthInit` gives a list of next steps. When in doubt, follow that list.
 1. Tip: The log summaries in the **setup** ui are ugly, but will help chase-down errors
 
 ## Connecting the Livestream
@@ -81,4 +82,4 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 3. Run `./DroneTV-kludgeloop` or `./DroneTV` manually, or out of `./DroneTV-startup`
 4. Examine the files in the **moods** directory, and the `commands/mood` command for hints
 
-# Coming Soon: Adding custom commands
+# Coming Soon: Enabling SoundCloud, Adding Custom Commands, Editing and Creating Themes, Secret and Elite Commands
