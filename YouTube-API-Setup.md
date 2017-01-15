@@ -1,4 +1,4 @@
-The current kit requires you provide your own YouTube API keys, but they're free. Here's how to get them.
+The kit currently requires your own YouTube API keys, but they're free. Here's how to get them.
 
 ## Google Developer Console Access
 1. Go to https://console.developers.google.com. Use the account you want to run the bot under.
