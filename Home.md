@@ -1,7 +1,7 @@
 # **Almost ready!** 
 See it in action at http://youtube.com/dronesoundtv
 
-See also [known issues](https://github.com/diemastermonkey/stageghost/issues) and [file manifest](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt).
+See also [File Manifest](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt), [Configuration Files] (https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files) and [Known Issues](https://github.com/diemastermonkey/stageghost/issues)
 
 # StageGhost: Chatbot for YouTube Livestreams/Automated Channels
 
