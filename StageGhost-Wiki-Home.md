@@ -3,31 +3,30 @@ See it in action at http://youtube.com/dronesoundtv
 
 See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt), [configuration files] (https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files) and [known issues](https://github.com/diemastermonkey/stageghost/issues)
 
-# StageGhost: Chatbot for YouTube Livestreams/Automated Channels
+# StageGhost Chatbot for Livestreams and Automated Channels
 
 * **Designed for Raspberry Pi**
-* Supports YouTube (Twitch and Facebook in the works)
+* Supports **YouTube** (Twitch and Facebook in the works)
 * Chat- and server-controlled livestream manipulation
 * Extensive automation features, easily extended "general commands", unique, user-controlled screen layouts, "Sub-Back Bot" and other exclusive features
 * Weird "background noise" feature that's difficult to extricate
 * Coming soon as a service?
 
-# What's in the "Hacker's Kit"
+# What's in the Kit
 This can hardly be described as an install kit. All of the right programs are included, but you will need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave enough, these details should help.
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
-* Your Own YouTube API Key
-* ...And a YouTube OAuth ClientSecret and ClientID
-* ...And a YouTube channel, and a livestream - obviously
-* Your usual streaming software (like obs), with window capture
+* Your Own YouTube API Key, OAuth ClientSecret and ClientID
+* A YouTube channel, with livestreaming enabled - obviously
+* Your own streaming software (like OBS), with window capture
 
 Extras...
 * A Freesound.org API key (for 'DroneTV' background sound)
-* A SoundCloud API key (for 'mix' command)
+* A SoundCloud API key (for 'mix' music player command)
 
 # Setup (Theoretically)
-This list is almost certainly incomplete:
+This procedure is almost certainly incomplete. Check for errors in output at each step before proceeding to the next.
 
 ## System Setup
 1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine). Set up networking.
