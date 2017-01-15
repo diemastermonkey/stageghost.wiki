@@ -38,7 +38,7 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Run `./PanelServer-startup` from the install directory. If it doesn't start, fix it before proceeding.
 1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make the next steps easier.
 1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). For more help, [read this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
-1. Set **config/dronetv.youtubeapikey**, to your  YouTube API Key (or edit the file manually).
+1. Using the 'setup' page, set **config/dronetv.youtubeapikey**, to your YouTube API Key (or edit the file manually).
 1. Set **config/dronetv.youtubeclientid** to your YouTube API ClientID
 1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret
 1. (Retired, skip this step) Set **config/dronetv.channelid** to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID.
