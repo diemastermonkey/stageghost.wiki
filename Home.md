@@ -1,4 +1,4 @@
-# **Almost ready!** 
+# **Almost there!** 
 See it in action at http://youtube.com/dronesoundtv
 
 See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt), [configuration files] (https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files) and [known issues](https://github.com/diemastermonkey/stageghost/issues)
@@ -41,16 +41,16 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Set **config/dronetv.youtubeapikey**, to your  YouTube API Key (or edit the file manually).
 1. Set **config/dronetv.youtubeclientid** to your YouTube API ClientID
 1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret
-1. _ (Retired) Set **config/dronetv.channelid** to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID. _
+1. (Retired, skip this step) Set **config/dronetv.channelid** to your YouTube Channel ID. Tip: Hover over your name on one of your video pages, copy and paste that somewhere - the code at the end is your Channel ID.
 
 ## Start Your Livestream
-1. Before continuing, **Start your livestream** if it isn't running. It must be public, or the bot won't be able to get to it.
+1. Before continuing, **Start your livestream**. It must be public, or the bot can't get to it.
 1. Make sure chat is enabled and working.
 
 ## Set Up Authentication, Authorization
 1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser...
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
-1. If the "oauth2callback" (probably) fails, just copy the code directly from the resulting URL, and put it in the **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
+1. If the "oauth2callback" (probably) fails, just copy the part after `code=` directly from the location bar URL, and put it in **config/dronetv.youtubeoauthtoken** file. Or use the setup ui to set the value.
 1. Run `./ytGetStreamIDs` once manually. Check carefully for errors in the output. Fix before proceeding.
 1. Run `./ytRefreshTokens` once manually. Check for errors in the output.
 1. The log summaries in the **setup** ui will help in chasing-down errors
