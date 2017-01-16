@@ -1,4 +1,4 @@
-# **Almost there!** 
+# **Almost ready...** 
 See it in action at http://youtube.com/dronesoundtv
 
 See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/master/notes/manifest.txt), [configuration files] (https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files) and [known issues](https://github.com/diemastermonkey/stageghost/issues)
