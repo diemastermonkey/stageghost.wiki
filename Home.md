@@ -37,7 +37,7 @@ This procedure is probably incomplete. Check for errors in output at each step b
 ## Initial Configuration
 1. From the install directory, run `./PanelServer-startup`. If it doesn't start, fix it before proceeding.
 1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make the next steps easier.
-1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). For more help, [read this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
+1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from [Google Developer Console](https://console.developers.google.com/apis/credentials). For more help, [read this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
 1. Use the 'setup' page to set **dronetv.youtubeapikey**, to your YouTube API Key (or edit the file config/dronetv.youtubeapikey manually).
 1. Set **dronetv.youtubeclientid** to your YouTube API ClientID
 1. Set **dronetv.youtubeclientsecret** to your YouTube Client Secret
@@ -48,18 +48,17 @@ Before continuing, **start your livestream**. It must be public, or the bot can'
 
 ## Configure Authentication, Authorization
 1. (New!) Does the setup page show a note about "Authentication setup", with a link? Click the link.
-1. Alternatively: In the install directory, run `./ytAuthInit` and open the URL in a browser.
+1. (Alternatively...) In the install directory, run `./ytAuthInit` and open the URL in a browser.
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
 1. If the "oauth2callback" fails (likely), just copy the part after `code=` from the location bar URL
-1. Use the setup page to paste the code into **sg.yttemptoken** - or edit the file manually.
+1. Use the setup page to paste the code into **sg.yttemptoken** - or do so manually.
 1. Run `./ytValidateTokens` - check carefully for errors in the output.
-1. Run `./ytGetStreamIDs` - watch for errors.
-1. Run `./ytRefreshTokens` - check, watch, check...
-1. Tip: `./ytAuthInit` gives a list of next steps. When in doubt, follow that list.
-1. Tip: The log summaries in the **setup** ui are ugly, but will help chase-down errors
+1. Run `./ytGetStreamIDs` - watching for errors...
+1. Run `./ytRefreshTokens` - and we're checking, and we're watching...
+1. Take a look at **dronetv.livestreamid**, **dronetv.livechatid** and **dronetv.channelid**. These are updated by `./ytGetStreamIDs`. If they don't look right, something is broken. Fix before continuing.
+1. Tips: `./ytAuthInit` gives a list of next steps. When in doubt, follow that list. The logs in the setup page are ugly, but will help chase-down errors
 
 ## Connecting the Livestream
-1. Take a look at **dronetv.livestreamid**, **dronetv.livechatid** and **dronetv.channelid**. These are updated by `./ytGetStreamIDs`, so if they're not right, something is broken. Fix before continuing.
 1. Try running `./ytTools-startup` - watch for errors. 
 1. If, impossibly, everything has worked, the bot will post a "Hello" of some sort to your live stream chat.
 1. If not, check the setup ui (or *.log, *.debug files) for insight. 
