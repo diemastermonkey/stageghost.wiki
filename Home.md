@@ -9,7 +9,7 @@ See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/mast
 * Supports **YouTube** (Twitch and Facebook in the works)
 * Advanced control of venue from chat and back-end
 * Exclusive automation features, easily extended "general commands", user-controlled layouts
-* "Sub-back bot", "Hype" and other features for community promotion
+* "Sub-back bot", "Hype" and other unique community promotion features
 * Weird "background noise" feature that's difficult to extricate
 * Coming soon as a service
 
