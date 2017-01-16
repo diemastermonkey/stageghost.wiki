@@ -8,9 +8,10 @@ See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/mast
 * **Designed for Raspberry Pi**
 * Supports **YouTube** (Twitch and Facebook in the works)
 * Advanced control of venue from chat and back-end
-* Exclusive automation features, easily extended "general commands", user-controlled layouts, "Sub-Back Bot" and other unique features
+* Exclusive automation features, easily extended "general commands", user-controlled layouts
+* "Sub-back bot", "Hype" and other features for community promotion
 * Weird "background noise" feature that's difficult to extricate
-* Coming soon as a service?
+* Coming soon as a service
 
 # What's in the Kit
 This is just short of production-ready: All of the right parts are included, but you need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave, these details should help.
