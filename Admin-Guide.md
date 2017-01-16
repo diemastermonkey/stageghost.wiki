@@ -9,9 +9,19 @@ You've actually got StageGhost running, wow, congratulations! This section will 
 ## Maintenance
 (Things to do or watch for on a long-running system)
 
-## Back-End Utility Commands
-(A few special tools used only by the back end or by scripts)
+## Utility Commands
+(Special tools used on the back end, plus the special ones in commands)
 
 ## The General Commands System
-(
+(How the commands in commands/* work, how to change their visibility and access, and how to make new  ones)
+
+## User Data Structure
+(User data available to commands, scripts and themes)
+
+## User Levels
+(Complete details on how user levels are handled by ytCheck)
+
+## The "Door Games" Model
+(How to use the commands system as a conduit to more advanced "door" type games, like "BOX" and "DOORS")
+
 
