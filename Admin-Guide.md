@@ -24,4 +24,9 @@ You've actually got StageGhost running, wow, congratulations! This section will 
 ## The "Door Games" Model
 (How to use the commands system as a conduit to more advanced "door" type games, like "BOX" and "DOORS")
 
+## Themes
+(How themes work, the front-end theme command, and making new ones)
+
+## User Themes
+(How per-user themes work, with the "THEME mine" and ".STYLE" commands)
 
