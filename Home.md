@@ -31,27 +31,27 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 ## System Setup
 1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine). Set up networking.
 1. SSH into the pi. Operation has only been tested under the 'pi' account.
-1. Download or clone the entire GIT hub. You should put it in **/pub/kits/sonicmonkeypi** but not ask why.
-1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You could run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable: Test them before proceeding.
+1. Download or clone the entire GIT hub. Put it in **/pub/kits/sonicmonkeypi** and don't ask why.
+1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You can run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable: Test them before proceeding.
 
 ## Configuration
 1. Run `./PanelServer-startup` from the install directory. If it doesn't start, fix it before proceeding.
 1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make the next steps easier.
 1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). For more help, [read this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
-1. Using the 'setup' page, set **config/dronetv.youtubeapikey**, to your YouTube API Key (or edit the file manually).
-1. Set **config/dronetv.youtubeclientid** to your YouTube API ClientID
-1. Set **config/dronetv.youtubeclientsecret** to your YouTube Client Secret
-1. (Retired, skip this step) Set **config/dronetv.channelid** to your YouTube Channel ID.
+1. Use the 'setup' page to set **dronetv.youtubeapikey**, to your YouTube API Key (or edit the file config/dronetv.youtubeapikey manually).
+1. Set **dronetv.youtubeclientid** to your YouTube API ClientID
+1. Set **dronetv.youtubeclientsecret** to your YouTube Client Secret
+1. (Retired: Skip this step) Set **dronetv.channelid** to your YouTube Channel ID.
 
 ## Start Your Livestream
-1. Before continuing, **Start your livestream**. It must be public, or the bot can't get to it.
-1. Make sure chat is enabled and working.
+Before continuing, **Start your livestream**. It must be public, or the bot can't get to it. Make sure chat is enabled and working.
 
 ## Set Up Authentication, Authorization
-1. In the install directory, run `./ytAuthInit`. It prints-out a URL. Open the URL in a browser.
+1. (New!) Does the setup page show a note about "Authentication setup", with a link? Click the link.
+1. Alternatively: In the install directory, run `./ytAuthInit` and open the URL in a browser.
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
-1. If the "oauth2callback" (probably) fails, just copy the part after `code=` from the location bar URL
-1. Use the setup page to paste the code into **config/sg.yttemptoken** - or edit the file manually.
+1. If the "oauth2callback" fails (likely), just copy the part after `code=` from the location bar URL
+1. Use the setup page to paste the code into **sg.yttemptoken** - or edit the file manually.
 1. Run `./ytValidateTokens` - check carefully for errors in the output.
 1. Run `./ytGetStreamIDs` - watch for errors.
 1. Run `./ytRefreshTokens` - check, watch, check...
@@ -59,7 +59,7 @@ This procedure is almost certainly incomplete. Check for errors in output at eac
 1. Tip: The log summaries in the **setup** ui are ugly, but will help chase-down errors
 
 ## Connecting the Livestream
-1. Take a look at **config/dronetv.livestreamid**, **config/dronetv.livechatid** and **config/dronetv.channelid**. These are updated by `./ytGetStreamIDs`, so if they're not right, something is broken. Fix before continuing.
+1. Take a look at **dronetv.livestreamid**, **dronetv.livechatid** and **dronetv.channelid**. These are updated by `./ytGetStreamIDs`, so if they're not right, something is broken. Fix before continuing.
 1. Try running `./ytTools-startup` - watch for errors. 
 1. If, impossibly, everything has worked, the bot will post a "Hello" of some sort to your live stream chat.
 1. If not, check the setup ui (or *.log, *.debug files) for insight. 
