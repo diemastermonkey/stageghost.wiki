@@ -28,7 +28,7 @@ This is just short of production-ready: All of the right parts are included, but
 This procedure is probably incomplete. Check for errors in output at each step before proceeding to the next.
 
 ## System Setup
-1. Get a Raspberry Pi. Setup and test Raspbian (Jessie Lite is fine). Set up networking.
+1. Get a Raspberry Pi. Setup and test Raspbian (Jessie Lite is fine), and networking.
 1. Log-in to the pi via SSH or terminal. Note: Operation only tested under the 'pi' account.
 1. Download or clone the entire GIT hub. Put it in **/pub/kits/sonicmonkeypi**. Don't ask why.
 1. Carefully read [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You can run it, but if it fails, the components covered in this file **must** still be installed and ready-to-go. Notably, the CPAN installs could fail on some Linuxes.
