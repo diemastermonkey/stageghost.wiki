@@ -7,14 +7,15 @@ See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/mast
 
 * **Designed for Raspberry Pi**
 * Supports **YouTube** (Twitch and Facebook in the works)
-* Advanced control of venue from chat and back-end
-* Exclusive automation features, easily extended "general commands", user-controlled layouts
-* "Sub-back bot", "Hype" and other unique community promotion features
+* Advanced venue control from chat and back-end
+* Exclusive automation features, extensible "general commands system"
+* User-controlled visual themes and user personalization
+* "Sub-back bot", "hype", and other unique community promotion features
 * Weird "background noise" feature that's difficult to extricate
 * Coming soon as a service
 
 # What's in the Kit
-This is just short of production-ready: All of the right parts are included, but you need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave, these details should help.
+This is just short of production-ready: All of the parts are included, but there are outrageous prerequisites and some manual configuration may be required. We are working on a proper 'setup' script, but if you're brave, these details will help.
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
@@ -24,7 +25,7 @@ This is just short of production-ready: All of the right parts are included, but
 * Optional: Freesound.org API key for ambient 'Dronesound'
 * Optional: SoundCloud API key for 'mix' music jukebox
 
-# Setup (Theoretically)
+# Setup and Installation
 This procedure is probably incomplete. Check for errors in output at each step before proceeding to the next.
 
 ## System Setup
@@ -33,7 +34,7 @@ This procedure is probably incomplete. Check for errors in output at each step b
 1. Download or clone the entire GIT hub. Put it in **/pub/kits/sonicmonkeypi**. Don't ask why.
 1. Carefully read [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You can run it, but if it fails, the components covered in this file **must** still be installed and ready-to-go. Notably, the CPAN installs could fail on some Linuxes.
 
-## Configuration
+## Initial Configuration
 1. From the install directory, run `./PanelServer-startup`. If it doesn't start, fix it before proceeding.
 1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make the next steps easier.
 1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). For more help, [read this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
@@ -45,7 +46,7 @@ This procedure is probably incomplete. Check for errors in output at each step b
 ## Start Your Livestream
 Before continuing, **start your livestream**. It must be public, or the bot can't get to it. Make sure chat is enabled and working.
 
-## Set Up Authentication, Authorization
+## Configure Authentication, Authorization
 1. (New!) Does the setup page show a note about "Authentication setup", with a link? Click the link.
 1. Alternatively: In the install directory, run `./ytAuthInit` and open the URL in a browser.
 1. Approve access for the bot. Be sure to use the account that owns the live stream.
@@ -66,7 +67,7 @@ Before continuing, **start your livestream**. It must be public, or the bot can'
 1. Re-starting from the `./ytAuthInit` step above is a good option.
 1. See also the complete listing of config/* files at https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files
 
-# If That All Worked
+# If It Worked, You're Gold!
 1. Go to http://your-raspberrypi-ip:8000 - you should see the "PanelServer" display there.
 1. Capture and display this window in OBS or other streaming software.
 1. Consider adding the startup script to your boot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
@@ -82,4 +83,4 @@ Before continuing, **start your livestream**. It must be public, or the bot can'
 3. Run `./DroneTV-kludgeloop` or `./DroneTV` manually, or out of `./DroneTV-startup`
 4. Examine the files in the **moods** directory, and the `commands/mood` command for hints
 
-# Coming Soon: Enabling SoundCloud, Adding Custom Commands, Editing and Creating Themes, Secret and Elite Commands
+## Coming Soon: Enabling SoundCloud, Adding Custom Commands, Editing and Creating Themes, Secret and Elite Commands
