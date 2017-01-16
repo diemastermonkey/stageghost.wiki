@@ -43,7 +43,7 @@ This procedure is probably incomplete. Check for errors in output at each step b
 1. (Retired: Skip this step) Set **dronetv.channelid** to your YouTube Channel ID.
 
 ## Start Your Livestream
-Before continuing, **Start your livestream**. It must be public, or the bot can't get to it. Make sure chat is enabled and working.
+Before continuing, **start your livestream**. It must be public, or the bot can't get to it. Make sure chat is enabled and working.
 
 ## Set Up Authentication, Authorization
 1. (New!) Does the setup page show a note about "Authentication setup", with a link? Click the link.
