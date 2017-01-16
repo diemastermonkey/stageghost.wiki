@@ -7,35 +7,33 @@ See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/mast
 
 * **Designed for Raspberry Pi**
 * Supports **YouTube** (Twitch and Facebook in the works)
-* Chat- and server-controlled livestream manipulation
-* Extensive automation features, easily extended "general commands", unique, user-controlled screen layouts, "Sub-Back Bot" and other exclusive features
+* Advanced control of venue from chat and back-end
+* Exclusive automation features, easily extended "general commands", user-controlled layouts, "Sub-Back Bot" and other unique features
 * Weird "background noise" feature that's difficult to extricate
 * Coming soon as a service?
 
 # What's in the Kit
-This can hardly be described as an install kit. All of the right programs are included, but you will need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave, these details should help.
+This is just short of production-ready: All of the right parts are included, but you need to meet outrageous prerequisites, and some manual configuration may be required to get it running. We are working on a proper 'setup' script, but if you're brave, these details should help.
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
-* Your Own YouTube API Key, OAuth ClientSecret and ClientID
-* A YouTube channel, with livestreaming enabled - obviously
+* Your own YouTube API Key, OAuth ClientSecret and ClientID
+* A YouTube channel, with livestreaming enabled
 * Your own streaming software (like OBS), with window capture
-
-Extras...
-* A Freesound.org API key (for 'DroneTV' background sound)
-* A SoundCloud API key (for 'mix' music player command)
+* Optional: Freesound.org API key for ambient 'Dronesound'
+* Optional: SoundCloud API key for 'mix' music jukebox
 
 # Setup (Theoretically)
-This procedure is almost certainly incomplete. Check for errors in output at each step before proceeding to the next.
+This procedure is probably incomplete. Check for errors in output at each step before proceeding to the next.
 
 ## System Setup
-1. Get a Raspberry Pi, setup and test Raspbian (Jessie Lite is fine). Set up networking.
-1. SSH into the pi. Operation has only been tested under the 'pi' account.
-1. Download or clone the entire GIT hub. Put it in **/pub/kits/sonicmonkeypi** and don't ask why.
-1. Carefully read the file [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You can run it, but it might fail and all the components covered in this file **must** be installed and ready-to-go. Importantly, the CPAN modules could fail on some systems. They must be operable: Test them before proceeding.
+1. Get a Raspberry Pi. Setup and test Raspbian (Jessie Lite is fine). Set up networking.
+1. Log-in to the pi via SSH or terminal. Note: Operation only tested under the 'pi' account.
+1. Download or clone the entire GIT hub. Put it in **/pub/kits/sonicmonkeypi**. Don't ask why.
+1. Carefully read [**notes/dtv-install**](https://github.com/diemastermonkey/stageghost/blob/master/notes/dtv-install). You can run it, but if it fails, the components covered in this file **must** still be installed and ready-to-go. Notably, the CPAN installs could fail on some Linuxes.
 
 ## Configuration
-1. Run `./PanelServer-startup` from the install directory. If it doesn't start, fix it before proceeding.
+1. From the install directory, run `./PanelServer-startup`. If it doesn't start, fix it before proceeding.
 1. Go to **http://your-raspberrypi-ip:8000/cgi-bin/setup** in a browser, replacing **your-raspberrypi-ip** with its IP address. This will make the next steps easier.
 1. Get your [Google YouTube API creds](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) from the [Google Developer Console](https://console.developers.google.com/apis/credentials). For more help, [read this](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup).
 1. Use the 'setup' page to set **dronetv.youtubeapikey**, to your YouTube API Key (or edit the file config/dronetv.youtubeapikey manually).
