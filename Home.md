@@ -54,18 +54,18 @@ Before continuing, **start your livestream**. It must be public, or the bot can'
 1. Run `./ytValidateTokens` - check carefully for errors in the output.
 1. Run `./ytGetStreamIDs` - watching for errors...
 1. Run `./ytRefreshTokens` - and we're checking, and we're watching...
-1. Take a look at **dronetv.livestreamid**, **dronetv.livechatid** and **dronetv.channelid**. These are updated by `./ytGetStreamIDs`. If they don't look right, something is broken. Fix before continuing.
+1. Finally, run `./ytTools-startup` - watch for errors.
+1. To be safe, take a look at **dronetv.livestreamid**, **dronetv.livechatid** and **dronetv.channelid**. These are updated by `./ytGetStreamIDs`. If they don't look right, something is broken. Fix before continuing.
 1. Tips: `./ytAuthInit` gives a list of next steps. When in doubt, follow that list. The logs in the setup page are ugly, but will help chase-down errors
 
-## Connecting the Livestream
-1. Try running `./ytTools-startup` - watch for errors. 
+## Testing on the Livestream
 1. If, impossibly, everything has worked, the bot will post a "Hello" of some sort to your live stream chat.
 1. If not, check the setup ui (or *.log, *.debug files) for insight. 
 1. The command `./ytSinglePost 'Hello world'` is a handy test. It posts to chat, when working. It creates a log in 'setup', when it's not.
 1. Re-starting from the `./ytAuthInit` step above is a good option.
 1. See also the complete listing of config/* files at https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files
 
-# If It Worked, You're Gold!
+# It Worked? You're Gold!
 1. Go to http://your-raspberrypi-ip:8000 - you should see the "PanelServer" display there.
 1. Capture and display this window in OBS or other streaming software.
 1. Consider adding the startup script to your boot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
