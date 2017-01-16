@@ -2,31 +2,34 @@ You've actually got StageGhost running, wow, congratulations! This section will 
 
 ***
 
-
-## Using the Setup Page
+## Managing the System
+### Using the Setup Page
 (How to make the best use of Setup, the logs, and caveats)
 
-## Maintenance
-(Things to do or watch for on a long-running system)
-
-## Utility Commands
+### Utility Commands
 (Special tools used on the back end, plus the special ones in commands)
+
+### Maintenance
+(Things to do or watch for on a long-running system)
 
 ## The General Commands System
 (How the commands in commands/* work, how to change their visibility and access, and how to make new  ones)
-
-## User Data Structure
-(User data available to commands, scripts and themes)
-
-## User Levels
-(Complete details on how user levels are handled by ytCheck)
-
-## The "Door Games" Model
+### Creating Commands
+(How)
+### The "Door Games" Model
 (How to use the commands system as a conduit to more advanced "door" type games, like "BOX" and "DOORS")
 
-## Themes
+## Users
+### User Data Structure
+(User data available to commands, scripts and themes)
+
+### User Levels
+(Complete details on how user levels are handled by ytCheck)
+
+## PanelServer
+### Themes
 (How themes work, the front-end theme command, and making new ones)
 
-## User Themes
+### User Themes
 (How per-user themes work, with the "THEME mine" and ".STYLE" commands)
 
