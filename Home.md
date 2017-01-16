@@ -68,7 +68,7 @@ Before continuing, **start your livestream**. It must be public, or the bot can'
 # It Worked? You're Gold!
 1. Go to http://your-raspberrypi-ip:8000 - you should see the "PanelServer" display there.
 1. Capture and display this window in OBS or other streaming software.
-1. Consider adding the startup script to your boot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup`
+1. Consider adding the startup script to your boot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup"`
 1. Alternatively, add only the startup scripts you need: `./ytTools-startup`, `./PanelServer-startup`
 1. Schedule recurring jobs to purge logs: the `commands/.purgelogs` does this, or could be a guide for your own.
 1. Edit configuration files to suit your taste, using the setup page or manually. You may want to adjust **dronetv.titles**, **dronetv.subcheck**, **dronetv.notetime**, and others
