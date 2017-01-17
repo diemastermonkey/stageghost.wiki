@@ -14,7 +14,7 @@ See also [file manifest](https://github.com/diemastermonkey/stageghost/blob/mast
 * Coming soon as a service
 
 # What's in the Kit
-This is just short of production-ready: All parts are included, but there are outrageous prerequisites and some manual configuration may be required. We are working on a proper 'setup' script, but if you're brave, these details may prove enough.
+This is just short of production-ready: All parts are included, but there are outrageous prerequisites and some manual configuration may be required. We are working on a proper 'setup' script, but if you're brave, these details are reported to work.
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
