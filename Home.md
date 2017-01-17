@@ -20,12 +20,12 @@ This is just short of production-ready: All parts are included, but there are ou
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
 * Your own [YouTube API](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) Key, OAuth ClientSecret and ClientID
 * A YouTube channel, with livestreaming enabled
-* Your own streaming software (like OBS), with window capture
-* Optional: Freesound.org API key for ambient 'Dronesound'
-* Optional: SoundCloud API key for 'mix' music jukebox
+* Your own streaming software (like [OBS](https://obsproject.com/download)), with window capture
+* Optional: [Freesound.org API key](http://www.freesound.org/home/login/?next=/apiv2/apply) for ambient 'Dronesound'
+* Optional: [SoundCloud API key](http://soundcloud.com/you/apps) for music jukebox features
 
 # Setup and Installation
-This procedure is probably incomplete. Check for errors in output at each step before proceeding to the next.
+Your mileage may vary: Check for errors in output at each step before proceeding to the next.
 
 ## System Setup
 1. Get a Raspberry Pi. Setup and test Raspbian (Jessie Lite is fine), and networking.
