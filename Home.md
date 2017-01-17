@@ -18,7 +18,7 @@ This is just short of production-ready: All parts are included, but there are ou
 
 # Outrageous Prequisites
 * **Currently tested only on Raspberry Pi B, Raspbian GNU/Linux 8** 
-* Your own YouTube API Key, OAuth ClientSecret and ClientID
+* Your own [YouTube API](https://github.com/diemastermonkey/stageghost/wiki/YouTube-API-Setup) Key, OAuth ClientSecret and ClientID
 * A YouTube channel, with livestreaming enabled
 * Your own streaming software (like OBS), with window capture
 * Optional: Freesound.org API key for ambient 'Dronesound'
