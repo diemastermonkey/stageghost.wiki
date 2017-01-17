@@ -65,20 +65,21 @@ Before continuing, **start your livestream**. It must be public, or the bot can'
 1. Re-starting from the `./ytAuthInit` step above is a good option.
 1. See also the complete listing of config/* files at https://github.com/diemastermonkey/stageghost/wiki/Configuration-Files
 
-# It Worked? You're Gold!
-1. Go to http://your-raspberrypi-ip:8000 - you should see the "PanelServer" display there.
-1. Capture and display this window in OBS or other streaming software.
-1. Consider adding the startup script to your boot crontab: `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup"`
-1. Alternatively, add only the startup scripts you need: `./ytTools-startup`, `./PanelServer-startup`
-1. Schedule recurring jobs to purge logs: the `commands/.purgelogs` does this, or could be a guide for your own.
-1. Edit configuration files to suit your taste, using the setup page or manually. You may want to adjust **dronetv.titles**, **dronetv.subcheck**, **dronetv.notetime**, and others
-1. Take a look at - or run - `./AttractMode`. It periodically changes titles, music, themes, etc.
-1. Take a look at the scripts in the `commands` sub-directory: They demonstrate how to use almost every feature, and how to connect them to chat
+# That Worked? Damn, You're Good!
+1. Go to **http://your-raspberrypi-ip:8000** - you should see the "PanelServer" display there.
+1. Capture and display that window in OBS or other streaming software.
+1. Consider adding the startup script to your boot crontab: `sudo crontab -e`, then `@reboot sudo -u pi "/pub/kits/sonicmonkeypi/DroneTV-startup"`
+1. Alternatively, cron only startup scripts you need: `ytTools-startup`, `PanelServer-startup`, etc.
+1. Schedule recurring jobs to purge things: `commands/.purgelogs` does this, or could be a guide for your own.
+1. Edit the configuration to suit your taste, using the setup page or manually. There are too many settings.
+1. Take a look at (or run) `./AttractMode`. It periodically changes titles, music, themes, etc.
+1. Look at the scripts in the `commands` sub-directory: They demonstrate how to use features and your own scripts to the stream, and to chat.
 
 # Advanced: Enable Dronesound
 1. Get a Freesound.org API Key (you will have to join): http://www.freesound.org/apiv2/apply
-2. Use the **setup** page to set your dronetv.freesoundtoken to your API key
-3. Run `./DroneTV-kludgeloop` or `./DroneTV` manually, or out of `./DroneTV-startup`
+2. Use the **setup** page to set *dronetv.freesoundtoken* to your API key
+3. Run `./DroneTV-kludgeloop` or `./DroneTV` manually, or from `./DroneTV-startup`
 4. Examine the files in the **moods** directory, and the `commands/mood` command for hints
 
-## Coming Soon: Enabling SoundCloud, Adding Custom Commands, Editing and Creating Themes, Secret and Elite Commands
+## Coming Soon
+Enable SoundCloud, Secret and Elite Commands, Custom Commands, Editing and Creating Themes
